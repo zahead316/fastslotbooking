@@ -1,6 +1,6 @@
 
 /* ====== YAHAN APNI IDs DAALO (jab ads account ready ho) ====== */
-var GOOGLE_TAG_ID = "";            // example: "AW-1234567890"
+var GOOGLE_TAG_ID = ""G-WS0V0LT6TP";            // example: "AW-1234567890"
 var GOOGLE_CONVERSION = "";        // example: "AW-1234567890/AbCdEfGh"
 var META_PIXEL_ID = "";            // example: "123456789012345"
 var WHATSAPP_NUMBER = "919417428447";
