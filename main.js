@@ -7,7 +7,7 @@ var WHATSAPP_NUMBER = "919417428447";
 var SERVICE_FEE = "";            // example: "Rs 2,999 per applicant"  (khali = "Contact us for the exact fee" dikhega)
 var BUSINESS_NAME = "";          // example: "Fast Slot Booking, Proprietor: Your Name"
 var BUSINESS_ADDRESS = "";       // example: "City, State, India"  (khali = address nahi dikhega)
-var WHATSAPP_TEXT = "Hello Fast Slot Booking, I need help with a US visa appointment.\n\n1. My visa type: \n2. My travel date: \n3. Locations I am flexible with: \n4. Number of applicants: \n5. How urgent is your date: ";
+var WHATSAPP_TEXT = "Hello Fast Slot Booking, I need guidance preparing for a US visa.\n\n1. My visa type: \n2. What I need help with: ";
 /* ============================================================ */
 
 (function(){
