@@ -104,3 +104,9 @@ nav.main a[aria-current=page]{background:var(--soft);box-shadow:inset 0 -2px 0 v
 .fl{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 6px}
 .foot a{margin-right:16px}
 @media(max-width:600px){nav.main{order:3;width:100%;margin:0;overflow-x:auto}}
+
+[hidden]{display:none!important}
+
+.card p.price{font-size:30px;font-weight:800;margin:4px 0 8px;color:var(--ink)}
+.card p.price small{font-size:14px;font-weight:500;color:var(--mut)}
+

@@ -4,7 +4,10 @@ var GOOGLE_TAG_ID = "";            // example: "AW-1234567890"
 var GOOGLE_CONVERSION = "";        // example: "AW-1234567890/AbCdEfGh"
 var META_PIXEL_ID = "";            // example: "123456789012345"
 var WHATSAPP_NUMBER = "919417428447";
-var WHATSAPP_TEXT = "Hello, I want an earlier US visa appointment. Please share the details.";
+var SERVICE_FEE = "";            // example: "Rs 2,999 per applicant"  (khali = "Contact us for the exact fee" dikhega)
+var BUSINESS_NAME = "";          // example: "Fast Slot Booking, Proprietor: Your Name"
+var BUSINESS_ADDRESS = "";       // example: "City, State, India"  (khali = address nahi dikhega)
+var WHATSAPP_TEXT = "Hello Fast Slot Booking, I need help with a US visa appointment.\n\n1. My visa type: \n2. My travel date: \n3. Locations I am flexible with: \n4. Number of applicants: \n5. How urgent is your date: ";
 /* ============================================================ */
 
 (function(){
@@ -46,3 +49,18 @@ var WHATSAPP_TEXT = "Hello, I want an earlier US visa appointment. Please share 
   btns.forEach(function(b){b.addEventListener("click",function(){var t=b.getAttribute("data-t");set(t);try{localStorage.setItem("fsb-theme",t)}catch(e){}})});
   try{var t=localStorage.getItem("fsb-theme");if(t)set(t)}catch(e){}
 })();
+
+(function(){
+  function each(sel,fn){document.querySelectorAll(sel).forEach(fn);}
+  if (SERVICE_FEE) each("[data-fee]",function(e){e.textContent=SERVICE_FEE;});
+  if (BUSINESS_ADDRESS) {
+    each("[data-addr]",function(e){e.textContent=BUSINESS_ADDRESS;});
+    each("[data-addr-wrap]",function(e){e.hidden=false;});
+  }
+  var line=[BUSINESS_NAME,BUSINESS_ADDRESS].filter(Boolean).join(" | ");
+  if (line) {
+    each("[data-biz]",function(e){e.textContent=line;});
+    each("[data-biz-wrap]",function(e){e.hidden=false;});
+  }
+})();
+
