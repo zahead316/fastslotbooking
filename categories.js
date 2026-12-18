@@ -1,8 +1,9 @@
 /* Services page par visa category boxes + har box me WhatsApp button */
 (function () {
   if (!/services/.test(location.pathname)) return;
+  var hero = document.querySelector(".phero");
   var target = document.getElementById("fee");
-  if (!target) return;
+  if (!hero && !target) return;
 
   var NUM = (typeof WHATSAPP_NUMBER !== "undefined" && WHATSAPP_NUMBER) ? WHATSAPP_NUMBER : "919417428447";
   var ITEMS = [
@@ -40,7 +41,25 @@
     '<p class="sub">Tap the button on your category to message us on WhatsApp. We will ask about your enquiry.</p>' +
     '<div class="grid">' + cards + '</div>' +
     '<p class="note">Official fees are charged by the US Government and can change. Our service fee is separate.</p></div>';
-  target.parentNode.insertBefore(sec, target);
+
+  /* Hero ke turant baad (sabse upar). Hero na mile toh purani jagah (fee se pehle). */
+  if (hero) {
+    hero.parentNode.insertBefore(sec, hero.nextSibling);
+  } else {
+    target.parentNode.insertBefore(sec, target);
+  }
+
+  /* "What we do" section ko category ki purani jagah (fee se pehle) le jao */
+  if (hero && target) {
+    var secs = document.querySelectorAll("main section");
+    for (var k = 0; k < secs.length; k++) {
+      var h = secs[k].querySelector("h2");
+      if (h && /^\s*What we do\s*$/i.test(h.textContent)) {
+        target.parentNode.insertBefore(secs[k], target);
+        break;
+      }
+    }
+  }
 
   sec.addEventListener("click", function (e) {
     var a = e.target.closest ? e.target.closest("a[data-cat]") : null;
