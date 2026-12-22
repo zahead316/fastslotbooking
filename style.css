@@ -1,5 +1,5 @@
-/* Coral hero, teal primary, light gold and mint support. WhatsApp green only on WhatsApp buttons. */
-:root{color-scheme:light;--wa:#2bd46b;--bg:#fffaf2;--ink:#1c2f30;--soft:#475c5b;--line:#eaddca;--line2:#00000026;--peach:#fbe3d6;--wine:#0f5f5f;--deep:#0a4243;--sun:#ecdcb4;--coral:#b8432f;--hero:#f6b8a0;--ht:#1c2f30;--hs:#3d3a38;--hg:#0a4a4b;--gl:#0f5f5f;--glt:#fffaf2;--est:#ecdcb4;--step:#ecdcb4;--quiz:#bfe0d6;--prep:#bfe0d6;--end:#f6b8a0;--fee:#fdeedd;--rnw:#fdeedd;--p1:#d9573f;--p2:#0f8078;--p3:#d8b872;--sky:#fde5cf}
+/* Default maroon theme, matched to the original site. */
+:root{color-scheme:light;--wa:#17a34a;--bg:#faf6f6;--ink:#10233a;--soft:#53657a;--line:#e1e7ef;--line2:#e1e7ef;--peach:#f3e9ea;--wine:#7d2238;--deep:#3a0d19;--sun:#faf6f6;--coral:#7d2238;--hero:#3a0d19;--ht:#ffffff;--hs:#dfd3d8;--hg:#ffffff;--gl:#3a0d19;--glt:#ffffff;--est:#faf6f6;--step:#faf6f6;--quiz:#faf6f6;--prep:#faf6f6;--end:#3a0d19;--fee:#faf6f6;--rnw:#faf6f6;--p1:#c2566a;--p2:#4f6b84;--p3:#d8a657;--sky:#f7ecd8;--acc:#d8a657}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
@@ -108,3 +108,29 @@ header nav a[aria-current]{background:var(--peach);font-weight:700}
 .two2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px)}.two2 ul{padding-left:20px;margin:18px 0 0}.two2 li+li{margin-top:9px}@media(max-width:700px){.two2{grid-template-columns:minmax(0,1fr)}}
 .reach{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.reach a{display:block;text-decoration:none;background:var(--quiz);color:var(--ink);border-radius:22px;padding:24px;overflow-wrap:anywhere}.reach a:first-child{background:var(--wa);color:#06281a}.reach b{display:block;font-size:20px;margin-bottom:4px}@media(max-width:760px){.reach{grid-template-columns:minmax(0,1fr)}}
 .pol .in{max-width:860px}.pol h2{font-size:34px;margin:44px 0 12px}.pol h2:first-child{margin-top:0}.pol li+li{margin-top:7px}.pol p+p{margin-top:12px}
+
+/* original look: white cards with a gold top line on one soft ground */
+h1,h2,h3,.big,.logo,.gl dd,.path b,.case b{font-family:"Plus Jakarta Sans",system-ui,sans-serif!important;letter-spacing:-.02em}
+h2{font-size:clamp(27px,3.600vw,38px)}h3{font-size:20px}
+.btn{border-radius:8px}.wa,.reach a:first-child{color:#fff}.wa:hover{background:#128a3d}
+header{background:#fff}header nav a[aria-current]{box-shadow:inset 0 -2px 0 var(--acc);border-radius:8px}
+.hero,.top{background:radial-gradient(1000px 460px at 85% 0%,#7d2238,#7d223800 70%),#3a0d19}
+.gl{border-top:1px solid #ffffff2b}.gl dt{color:#dfd3d8}
+section.band[style*=peach],.enq{background:var(--bg)!important}
+.pk article,.pk article:nth-child(2),.svc article,.svc article:nth-child(4n+1),.vis article:nth-child(n),.card,.phone,.zero,.reach a{background:#fff;color:var(--ink);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:10px;box-shadow:0 8px 24px #0f233c0f}
+.pk article>p:not(.due),.svc p,.vis p,.card p{color:var(--soft)}
+.pk article:nth-child(2) li::before{border-color:var(--wine)}.pk article .no::before{border-color:currentColor!important}
+.pk .big{font-size:clamp(38px,4.200vw,50px)}.pk .due,.pk article:nth-child(2) .due{border-color:var(--line)}
+.pk .btn,.pk article:nth-child(2) .btn{background:var(--wine);color:#fff}
+.vis small{align-self:flex-start;background:var(--peach);padding:4px 12px;border-radius:99px;font-size:14px}
+.path b,.path li:last-child b{background:var(--acc);color:var(--ink)}.path::before{border-color:var(--acc)}
+.cmp table{background:#fff;border-radius:10px;box-shadow:0 0 0 1px var(--line)}.cmp thead th{background:var(--peach);color:var(--ink)}
+.tick label,.rq label,.two input,#cat,.chips span{background:#fff;border-radius:10px}.chips input:checked+span{background:var(--wine)}
+#rr{background:var(--peach);border-radius:10px}#rr.ok{background:var(--wine)}
+.card #pv{background:var(--peach);color:var(--ink)}.way b{background:var(--peach);color:var(--ink);border-radius:8px}.way b.we{background:var(--wine);color:#fff}
+.est div,.fees dl div,.case li,.way li{border-color:var(--line)}
+details,details:last-child{background:#fff;border:1px solid var(--line);border-radius:10px;margin-bottom:10px}summary{padding:15px 48px 15px 20px;font-size:17px}summary::after{right:18px;top:7px}details p{padding:0 20px 18px}
+.reach a:first-child{background:var(--wa);border-color:var(--wa);color:#fff}
+.end{color:#fff;text-align:center}.end .in{flex-direction:column;justify-content:center;gap:22px}.end p{margin-inline:auto;color:#dfd3d8}.end .btn{background:var(--wa)!important}
+article>svg{background:#ecdcd7;border-radius:10px;padding:8px;box-sizing:border-box}
+footer{border-top:1px solid #ffffff2b}
