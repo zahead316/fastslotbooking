@@ -1,0 +1,50 @@
+FAST SLOT BOOKING KI NAYI WEBSITE
+
+
+1. PEHLE APNE COMPUTER PAR DEKH LO
+
+   ZIP file par right click karke "Extract All" karo.
+   "Upload karo" folder kholo aur index.html par double click karo.
+   Poori site aapke browser mein khul jayegi. Abhi ye sirf aapko dikh rahi hai.
+
+
+2. GITHUB PAR DAALO
+
+   a. github.com/zahead316/fastslotbooking kholo aur login karo.
+   b. "Add file" dabao, phir "Upload files".
+   c. "Upload karo" folder kholo. Uske ANDAR ki saari cheezein select karo (Ctrl + A)
+      aur mouse se pakad kar GitHub wale page par chhod do.
+      "site" naam ka folder bhi saath jana chahiye. Usme photos, font aur design hain.
+   d. Neeche hara "Commit changes" button dabao.
+   e. Thodi der baad www.fastslotbooking.in kholo. GitHub ko 10 minute tak lag sakte hain.
+      Purani site dikhe to Ctrl + F5 dabao.
+
+   CNAME file kabhi delete mat karna. Usi se aapka domain www.fastslotbooking.in chalta hai.
+
+   Purani files (style.css, main.js, categories.js, logo.webp, logo-small.webp) ab kaam mein
+   nahi aati. Unhe rehne do ya delete kar do, dono theek hai.
+
+
+3. PRICE YA NUMBER BADALNA HO
+
+   GitHub par "site" folder kholo, phir site.js, phir pencil (Edit) dabao.
+   Sabse upar "Yahan badlo" likha hai. Wahan se ye badal sakte ho:
+   aapke price, WhatsApp number, US visa fee aur Google ID.
+   Price ek hi jagah badalna hai, poori site par apne aap badal jayega.
+   (Call wala number aur address har page ke neeche alag se likha hai.)
+
+
+4. APNI PHOTO LAGANI HO
+
+   Photo ka naam owner.jpg rakho. Khadi (portrait) photo sabse achhi lagegi.
+   Use index.html ke saath upload karo.
+   Phir site.js mein ye line aise likho:
+
+   const OWNER_PHOTO = "owner.jpg";
+
+   Jab tak photo nahi lagti, uski jagah dukaan ki 3D picture dikhegi.
+
+
+5. PURANI SITE WAPAS CHAHIYE HO
+
+   GitHub par "Commits" mein purani files ka record rehta hai. Kuch bhi khota nahi.
