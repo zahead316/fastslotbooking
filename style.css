@@ -99,6 +99,10 @@ header nav a[aria-current]{background:var(--peach);font-weight:700}
 @media(max-width:900px){.vis{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:580px){.vis{grid-template-columns:minmax(0,1fr)}}
 .case{list-style:none;margin:32px 0 0;padding:0}.case li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 28px;align-items:center;padding:20px 0;border-top:1px solid var(--line2)}.case p{margin-top:4px;color:var(--soft)}.case b{font:800 26px Gabarito,sans-serif;color:var(--wine);text-align:right}@media(max-width:560px){.case li{grid-template-columns:minmax(0,1fr)}.case b{text-align:left}}
 @media(max-width:480px){header nav a{font-size:13.500px;padding:12px 4px}}
+/* India */
+.logo span{display:block}.logo small{display:block;font-size:13px;font-weight:700;color:var(--wine);margin-top:4px}footer .logo small{color:var(--p3)}
+.ind{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0;padding:0;font-size:14.500px}.ind li{padding:6px 14px;border-radius:99px;border:1px solid #ffffff44;background:#ffffff14}.ind .c{display:flex;align-items:center;gap:6px;background:var(--p3);border-color:var(--p3);color:#3a0d19;font-weight:700}.ind svg{width:16px;height:16px}
+.from{display:flex;align-items:center;gap:10px;font-weight:700}.from span{padding:9px 16px;border-radius:10px;background:var(--wine);color:#fff}
 /* services */
 .svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}.svc article{background:var(--peach);border-radius:22px;padding:26px}.svc article:nth-child(4n+1){background:var(--quiz)}.svc svg{width:52px;height:52px}.svc h3{margin:16px 0 8px}
 @media(max-width:860px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.svc{grid-template-columns:minmax(0,1fr)}}

@@ -7,7 +7,7 @@ const $ = i => document.getElementById(i);
 
 // default WhatsApp message on every page
 document.querySelectorAll('[data-wa]').forEach(a => {
-  a.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent('Hello Fast Slot Booking, I have an enquiry.');
+  a.href = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent('Hello Fast Slot Booking, I have an enquiry from India.');
 });
 
 // Contact page: enquiry form and estimate
@@ -20,7 +20,7 @@ const pick=k=>document.querySelector(`input[name=${k}]:checked`).value;
 const draw=()=>{
   const c=cats[$('cat').value],n=Math.min(20,Math.max(1,Math.floor($('ppl').value)||1)),k=sets.cs.indexOf(pick('cs'));
   $('e1').textContent=$('cat').value==='0'?'₹'+(price[k]*n).toLocaleString('en-IN'):'Confirmed on WhatsApp';$('e3').textContent=k?'₹0 advance':'₹'+(499*n).toLocaleString('en-IN')+', part of our fee';$('e2').textContent='$'+c[2]*n;
-  const m=['Hello Fast Slot Booking, I have an enquiry.','',`Name: ${$('nm').value.trim()}`,`Package: ${pick('cs')}`,`Visa category: ${c[0]}`,`Preferred location: ${pick('cl')}`,`Travel plan: ${$('when').value.trim()}`,`Applicants: ${n}`].join('\n');
+  const m=['Hello Fast Slot Booking, I have an enquiry.','',`Name: ${$('nm').value.trim()}`,`Package: ${pick('cs')}`,`Visa category: ${c[0]}`,`Applying from: India`,`Preferred location: ${pick('cl')}`,`Travel plan: ${$('when').value.trim()}`,`Applicants: ${n}`].join('\n');
   $('msg').textContent=m;
   const u='https://wa.me/'+WHATSAPP_NUMBER+'?text='+encodeURIComponent(m);
   $('send').href=u;document.querySelectorAll('[data-wa]').forEach(a=>a.href=u);
