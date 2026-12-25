@@ -36,7 +36,7 @@ $$("a[data-wa]").forEach(a => { a.href = waLink(a.dataset.wa); });
 if (OWNER_PHOTO) $$("[data-owner]").forEach(box => {
   const img = new Image();
   img.src = OWNER_PHOTO;
-  img.alt = "Md Zahead Qamar, owner of Fast Slot Booking";
+  img.alt = "Owner of Fast Slot Booking";
   img.className = "photo";
   box.replaceChildren(img);
   box.hidden = false;
